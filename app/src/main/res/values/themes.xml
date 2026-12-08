@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PokeBridge.Monolith" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/accent_vermilion</item>
+        <item name="colorPrimaryVariant">@color/accent_vermilion_deep</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="colorSecondary">@color/phosphor_emerald</item>
+        <item name="colorOnSecondary">@color/bg_void</item>
+        <item name="android:colorBackground">@color/bg_void</item>
+        <item name="colorSurface">@color/surface_plate</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/bg_void</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

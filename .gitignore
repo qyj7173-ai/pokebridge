@@ -1,0 +1,35 @@
+# Android / Gradle
+*.iml
+.gradle/
+.idea/
+.kotlin/
+.navigation/
+local.properties
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.jks
+*.keystore
+*.hprof
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Local secrets & private workflow rules
+pc_listener/mailer_config.json
+AGENTS.md
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log

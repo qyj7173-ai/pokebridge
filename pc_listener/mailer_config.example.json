@@ -1,0 +1,15 @@
+{
+  "host": "0.0.0.0",
+  "port": 9527,
+  "token": "YOUR_POKE_TOKEN",
+  "bridge_root": "",
+  "smtp_host": "smtp.qq.com",
+  "smtp_port": 465,
+  "smtp_user": "your-email@qq.com",
+  "smtp_pass": "YOUR_SMTP_AUTH_CODE",
+  "mail_to": "your-email@qq.com",
+  "mail_enabled": false,
+  "max_attach_mb": 20,
+  "max_attach_count": 5,
+  "attach_allowed_roots": []
+}

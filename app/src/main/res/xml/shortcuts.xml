@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_poke"
+        android:enabled="true"
+        android:icon="@drawable/ic_poke_tile"
+        android:shortcutShortLabel="@string/shortcut_quick_poke_short"
+        android:shortcutLongLabel="@string/shortcut_quick_poke_long">
+        <intent
+            android:action="com.qyj.pokebridge.ACTION_QUICK_POKE"
+            android:targetPackage="com.qyj.pokebridge"
+            android:targetClass="com.qyj.pokebridge.MainActivity">
+            <extra
+                android:name="auto_poke"
+                android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>

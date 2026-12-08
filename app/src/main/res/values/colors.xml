@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_void">#000000</color>
+    <color name="surface_plate">#0B0D11</color>
+    <color name="surface_recessed">#12161D</color>
+    <color name="surface_pill_active">#1B212C</color>
+    <color name="border_etched">#222834</color>
+    <color name="border_highlight">#1AFFFFFF</color>
+    <color name="accent_vermilion">#FF4500</color>
+    <color name="accent_vermilion_deep">#B82E00</color>
+    <color name="accent_vermilion_glow">#33FF4500</color>
+    <color name="phosphor_emerald">#00E676</color>
+    <color name="phosphor_cyan">#38BDF8</color>
+    <color name="phosphor_amber">#FFB300</color>
+    <color name="phosphor_crimson">#FF3B30</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#8B95A5</color>
+    <color name="text_muted">#4E5666</color>
+</resources>

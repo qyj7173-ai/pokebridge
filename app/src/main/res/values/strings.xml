@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">戳一戳</string>
+    <string name="shortcut_quick_poke_short">立即戳一戳</string>
+    <string name="shortcut_quick_poke_long">立即唤醒远程 Antigravity</string>
+</resources>
